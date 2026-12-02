@@ -1,7 +1,6 @@
 # LOGICAL OPERARTORS
 # Logical operators are used to combine conditional statements:
 
-
 # and 	Returns True if both statements are true  (x < 5 and  x < 10)
 # or	Returns True if one of the statements is true	(x < 5 or x < 4)
 # not	Reverse the result, returns False if the result is true	not(x < 5 and x < 10)
@@ -11,7 +10,7 @@
 
 x = 5
 
-print(x > 0 and x < 10)
+print(x > 0 and x < 10) 
 
 
 # Here we test if a number is less than 5 or greater than 10:

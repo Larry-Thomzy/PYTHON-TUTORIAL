@@ -1,7 +1,6 @@
 # Comparison Operators
 # Comparison operators are used to compare two values:
 
-
 #   ==	Means Equals to 	e.g(x == y)
 #   !=	Not equal	e.g(x != y)
 #   >	Greater than	e.g(x > y)
