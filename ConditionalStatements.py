@@ -219,6 +219,8 @@ print("A") if a > b else print("B") # This is what we call One-line if/else stat
 a = 10
 b = 20
 bigger = a if a > b else b
+
+
 print("Bigger is", bigger)
 # The syntax follows this pattern:
 # variable = value_if_true if condition else value_if_false
