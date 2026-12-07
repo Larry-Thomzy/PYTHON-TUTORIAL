@@ -131,6 +131,7 @@ for x in [0, 1, 2]:
 
 # multiplication table generator
 num = int(input("Enter a number: "))
+
 for i in range(1,13):
   print(f"{num} X {i} = {num * i} ")
 

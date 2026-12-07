@@ -94,4 +94,23 @@ else:
 # Number guessing game:
 # set a secret number. Keep asking the user to guess the number until they get it right
 
+prize = 1000000
+lucky = 15
+guess = eval(input(f"Guess the lucky number (1-30) and stand a chance to win ${prize:,.2f}: "))
 
+while guess != lucky:
+  if guess > 30 or guess <= 0:
+    prize -= 100000
+    print(f"Cash prize has been reduced to ${prize:,.2f}")
+    guess = eval(input("Out of  Range, Try again:"))
+  elif guess > lucky:
+    prize -= 100000
+    print(f"Cash prize has been reduced to ${prize:,.2f}")
+    guess = eval(input("Too High, Try again:"))
+  elif guess < lucky:
+    prize -= 100000
+    print(f"Cash prize has been reduced to ${prize:,.2f}")
+    guess = eval(input("Too Low, Try again:"))
+
+print("Hurray !!!! You got it right")
+print(f"You are going home with ${prize:,.2f} ")
