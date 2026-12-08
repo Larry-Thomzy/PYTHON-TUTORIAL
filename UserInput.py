@@ -2,12 +2,12 @@ import math
 
 # User Input
 # Python allows for user input.
-# That means we are able to ask the user for input.
+# That means we are able to ask the user for an input.
 # The following example asks for your name, and when you enter a name,
 # it gets printed on the screen:
 
-print("Enter your name:")
-name = input
+print("Enter your name:") # prompt
+name = input()
 print(f"Hello {name}")
 
 # Python stops executing when it comes to the input() function,
@@ -42,7 +42,7 @@ print(f"Do you want a {fav2} {fav1} with {fav3} legs?")
 # You can convert the input into a number with the float(), int() function:
 # To find the square root, the input has to be converted into a number:
 
-x = input("Enter a number:")
+x = input("Enter a number:") # "Boy"
 
 #find the square root of the number:
 y = math.sqrt(float(x))
@@ -59,7 +59,7 @@ print(f"The square root of {x} is {y}")
 
 y = True
 while y == True:
-  x = input("Enter a number:")
+  x = input("Enter a number:") # 
   try:
     x = float(x)
     y = False

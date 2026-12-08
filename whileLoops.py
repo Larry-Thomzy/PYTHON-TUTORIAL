@@ -70,10 +70,6 @@ else:
 
 
 
-
-
-
-
 # Excercies 1
 # password == 123
 # Keep Prompting  a user to enter a password if incorrect

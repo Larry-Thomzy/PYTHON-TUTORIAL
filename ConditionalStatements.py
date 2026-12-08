@@ -349,6 +349,8 @@ else:
 
 
 
+
+
 # Range checking with logical operators:
 
 score = 85
@@ -412,7 +414,6 @@ if score >= 60:
 else:
   print("Fail")
 
-
 # Nested If vs Logical Operators
 # Sometimes nested if statements can be simplified using logical operators like and. The choice depends on your logic.
 
@@ -472,8 +473,7 @@ else:
 
 
 # The pass Statement
-# if statements cannot be empty, but if you for some reason have an if statement with no content, put in the pass statement to avoid getting an error.
-
+# if statements cannot be empty, but if you for some reason have an if statement with no content, put in the pass statement to avoid getting an error. 
 
 a = 33
 b = 200
