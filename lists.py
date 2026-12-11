@@ -140,11 +140,11 @@ print(L)
 
 # how to use pop function
 L =[3,9,5,6,7]
-x =L.pop(2)
+x =L.pop(0)
 print(x)
 
 # how to use insert function
-L =[3,9,5,6,7]
+L =[3,9,5,6,7] # [3,8,9,5,6,7]
 L.insert(1,8)
 print(L)
 

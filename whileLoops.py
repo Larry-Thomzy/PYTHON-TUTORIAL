@@ -80,33 +80,35 @@ else:
 
 # Write a program that prints numbers 10 to 1 using while loops
 
-# Write a program that prints all even numbers from 1 to 20 using a while loop
+# Write a program that prints all even numbers from 1 to 20 using a while loop1
 
 # Write a program that calculates the sum of numbers from 1 to 50 using a while loop
-
 
 # write a program that prints the multiplication table of 5 (from 5 x 1 to 5 x 10) using a while loop
 
 # Number guessing game:
 # set a secret number. Keep asking the user to guess the number until they get it right
-
 prize = 1000000
-lucky = 15
-guess = eval(input(f"Guess the lucky number (1-30) and stand a chance to win ${prize:,.2f}: "))
+attempt = 5
+secret = 7
+guess = int(input("Enter the lucky number(1-20):"))
 
-while guess != lucky:
-  if guess > 30 or guess <= 0:
-    prize -= 100000
-    print(f"Cash prize has been reduced to ${prize:,.2f}")
-    guess = eval(input("Out of  Range, Try again:"))
-  elif guess > lucky:
-    prize -= 100000
-    print(f"Cash prize has been reduced to ${prize:,.2f}")
-    guess = eval(input("Too High, Try again:"))
-  elif guess < lucky:
-    prize -= 100000
-    print(f"Cash prize has been reduced to ${prize:,.2f}")
-    guess = eval(input("Too Low, Try again:"))
-
-print("Hurray !!!! You got it right")
-print(f"You are going home with ${prize:,.2f} ")
+while guess != secret:
+  prize -= 100000
+  attempt -= 1
+  if attempt == 0:
+    print("Sorry You've been disqualified, You have Zero Attempts left ")
+    break
+  if guess > secret:
+    print("Wrong, Too high")
+    print("Your prize has been reduced to", prize)
+    print("You have", attempt, "attempts left")
+    guess = int(input("Try again: "))
+  elif guess < secret:
+     print("Wrong, Too Low")
+     print("Your prize has been reduced to", prize)
+     print("You have", attempt, "attempts left")
+     
+     guess = int(input("Try again: "))
+else:
+  print("Congratulations You won", prize)

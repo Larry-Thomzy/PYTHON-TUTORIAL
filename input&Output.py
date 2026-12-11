@@ -3,17 +3,18 @@
 # Taking input terminates with a new line character and if there are any spaces in the input line it results in error
 
 # Prints out the input received from user
-# astring = input("Enter a String: ") # give hello as input
-# print(astring)
+astring = input("Enter a String: ") # give hello as input
+print(astring)
 
 # print(input("Enter your statement"))
 
 # after taking the input we can convert them to our required data type using functions like int(),float(),str()
-# num =int(input("Enter an integer: "))
-# print(num * 2)
-# decimalnum = input("Enter a decimal number: ")
-# decimalnum=float(input("Enter a floating point number: "))
-# print(decimalnum)
+num =int(input("Enter an integer: "))
+print(num * 2)
+
+decimalnum = input("Enter a decimal number: ")
+decimalnum=float(input("Enter a floating point number: "))
+print(decimalnum)
 
 
 #NOTE: the default datatype for input() is String
@@ -23,9 +24,9 @@
 
 
 #give two integers in first line and more than two integers in third line
-# a, b = map(int, input("Enter 2 numbers separated with space").split())
-#
-# array = input("Enter 3 numbers separated with space").split()
+a, b = map(int, input("Enter 2 numbers separated with space").split())
+
+array = input("Enter 3 numbers separated with space").split()
 # sum = 0
 # for each in array:
 #     sum = sum + int(each)

@@ -50,7 +50,6 @@ for x in fruits:
   if x == "banana":
     continue
   print(x)
-
 # The range() Function
 # To loop through a set of code a specified number of times, we can use the range() function,
 
@@ -72,7 +71,6 @@ for x in range(2, 6):
   print(x)
 
 # The range() function defaults to increment the sequence by 1, however it is possible to specify the increment value by adding a third parameter: range(2, 30, 3):
-
 # Increment the sequence with 3 (default is 1):
 for x in range(2, 30, 3):
   print(x)
@@ -120,7 +118,6 @@ for i in forms:
   for j in names:
     print(i,j)
 
-
 # The pass Statement
 # for loops cannot be empty, but if you for some reason have a for loop with no content,
 # put in the pass statement to avoid getting an error.
@@ -136,3 +133,5 @@ for i in range(1,13):
   print(f"{num} X {i} = {num * i} ")
 
 
+# Ask a user to enter a number
+# Then generate the multiplication table of that number down to table 12
