@@ -123,9 +123,13 @@ for i in forms:
 # put in the pass statement to avoid getting an error.
 
 for x in [0, 1, 2]:
-    pass
+  pass
 
+for i  in range(10):
+  for j in range(1,5):
+    print(i,j)
 
+# 
 # multiplication table generator
 num = int(input("Enter a number: "))
 
