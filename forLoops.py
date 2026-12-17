@@ -139,3 +139,10 @@ for i in range(1,13):
 
 # Ask a user to enter a number
 # Then generate the multiplication table of that number down to table 12
+
+
+num = int(input("Enter a number"))
+for i in range (num,13):
+  print("Table ", i)
+  for j in range(1,13):
+    print(f"{i} X {j} = {i * j}")

@@ -60,7 +60,7 @@ print(txt)
 # Return "Expensive" if the price is over 50, otherwise return "Cheap":
 
 price = 49
-txt = f"It is very {'Expensive' if price>50 else 'Cheap'}"
+txt = f"It is very {'ExpensiveCheap' if price>50 else 'Cheap'}"
 print(txt)
 
 
@@ -97,7 +97,7 @@ print(txt)
 # Use a comma as a thousand separator:
 
 price = 59000000
-txt = f"The price is {price:.2f} dollars"
+txt = f"The price is {price:,.2f} dollars"
 print(txt)
 
 # String format()
@@ -154,7 +154,6 @@ print(txt.format(age, name))
 
 myorder = "I have a {carname}, it is a {model}."
 print(myorder.format(carname = "Ford", model = "Mustang"))
-
 
 
 
