@@ -3,15 +3,15 @@
 # We learnt earlier about comparison opersators which we'll be using together with if statments
 # if statments comes in handy during decision making, validation etc.
 
-# We make use of the 'if' keyword using to write/define an if statement
+# We make use of the 'if' keyword  to write/define an if statement
 
 a = 10
-b = 15
+b = 5
 
 if a > b:
     print("A is greater than B")
 
-score = 69
+score = 72
 if score >= 70:
     print("Pass")
 
@@ -40,7 +40,7 @@ else:
 
 # Elif, it is used when we have multiple options
 
-score = 85
+score = int(input("Enter your score"))
 if score >= 70:
     print("A")
 elif score >= 60:
@@ -52,7 +52,7 @@ elif score >= 40:
 else:
     print("E")
 
-age = 70
+age = 16
 if age < 13:
   print("You are a child")
 elif age < 20:
@@ -63,3 +63,17 @@ elif age >= 65:
   print("You are a senior")
 
 
+username = "Larry"
+password = "mypass123"
+
+myusername = input("Enter your username: ")
+mypass = input("Enter your password: ")
+
+if myusername == username and mypass == password:
+   print("Login Successful")
+elif  myusername == username and not (mypass == password):
+   print("incorrect Password")
+elif not (myusername == username):
+   print("Invalid Username")
+else:
+   print("Something went wrong")

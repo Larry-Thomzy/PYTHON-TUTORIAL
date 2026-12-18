@@ -67,3 +67,93 @@ print(a)
 
 a **= 2 # same as a = a ** 2
 print(a)
+
+# BASIC OPERATORS
+
+a = 5
+b = 4
+
+c = a + b
+print(c)
+print(a + b)
+
+c = a - b
+print(c)
+
+c = a * b
+print(c)
+
+c = a / b
+print(c)
+
+c = a % b
+print(c)
+
+c = a ** b
+print(c)
+
+# COMPARISON OPERATORS
+
+x = 10
+y = 5
+name = "Larry"
+
+result = x == y
+print(result)
+
+result = name == "Larry"
+print(result)
+
+result = x != y
+print(result)
+print(x != y)
+
+
+print(x > y)
+print(x < y)
+print(x >= y)
+print(x <= y)
+
+
+hasTicket = True
+age = 18
+
+print("-----------------")
+entry = hasTicket and age >= 18
+print(entry)
+
+print("-----------------")
+hasPetrol = True
+hasElectricCurrent = False
+
+canDrive = hasPetrol or hasElectricCurrent
+print(canDrive)
+
+print("-----------------")
+print(not (hasTicket and age >= 18))
+
+
+
+print("-----------------")
+a = 2
+b = 2
+
+name = "Larry"
+myname = "Larry"
+
+print(a == b)
+print(a is b)
+
+print("-----------------")
+
+print(name == myname)
+print(name is myname)
+
+
+print("-----------------")
+
+fruits = ["apple", "banana", "cherry"]
+myfruit = ["apple", "banana", "cherry"]
+
+print(fruits == myfruit)
+print(fruits is myfruit)
